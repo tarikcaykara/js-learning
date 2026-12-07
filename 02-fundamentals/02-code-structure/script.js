@@ -35,7 +35,25 @@
 // Prediction: The alert will show 3, because the parenthesis is closed
 // and the other lines will not be included.
 // Result: One alert showed 3. No errors in the console.
-// TODO: Check again after 2.4 Variables. Were the lines really not included? 
+// TODO (answered after 2.4): Yes, the lines were included. See the follow-up below. 
+
+// Exercise 2c follow up: store the whole expression in a variable
+// Prediction: The first alert will show 3 and the second alert will show undefined
+// because the lines will not be joined and result will only get the return value of alert(3).
+// Result: The first alert showed 3, the second alert showed NaN. No errors.
+// My prediction was wrong. Without a semicolon, the lines were joined into one expression:
+// alert(3) + 1 + 2. alert(3) returned undefined, undefined + 1 + 2 gave NaN (Not a Number),
+// and NaN was assigned to result. This is a silent bug: no error, but a wrong result.
+// With a semicolon after alert(3), the second alert showed undefined.
+// The semicolon ended the statement, so result got undefined,
+// and +1 and +2 became separate statements that were evaluated and thrown away.
+
+// let result = alert(3)
+// +1
+// +2
+// alert(result);
+
+
 
 // alert(3)
 // +1
