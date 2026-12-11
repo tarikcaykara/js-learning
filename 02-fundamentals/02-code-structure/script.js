@@ -3,7 +3,7 @@
 
 // alert('hello world'); alert('hello world');
 
-// Exercise 1b: Two statements on seperate lines without semicolons
+// Exercise 1b: Two statements on separate lines without semicolons
 // Prediction: The code will run and show two alerts one after another, same as 1a.
 // Result: Two alerts showed "hello" and "world" one after another. No errors.
 // My prediction was right because JavaScript treats the line break as a semicolon (automatic semicolon insertion).
